@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>先解压</strong>，电脑选 EXE，安卓选 APK<br>
-  <sub>v2.2.0 · Windows 64 位 · 安卓 7.0+（ARM64）</sub>
+  <sub>v2.2.0 · Windows x64 · 安卓 7.0+ · <a href="#下载后怎么安装">安装说明</a></sub>
 </p>
 
 ![唐小天展开飞翼，飞过启真湖和图书馆](docs/campus/lake-flight.webp)
@@ -24,7 +24,7 @@
   <img src="docs/campus/qizhen-night.webp" width="380" alt="夜色里，图书馆的灯光倒映在启真湖中">
 </p>
 
-<p align="center"><sub>Windows 版实机取景 · 高清画质 · 已隐藏操作界面</sub></p>
+<p align="center"><sub>Windows 高清实机截图 · 已隐藏操作界面</sub></p>
 
 ### 下载后怎么安装
 
