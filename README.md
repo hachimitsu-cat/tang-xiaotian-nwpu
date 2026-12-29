@@ -1,21 +1,21 @@
-<h1 align="center">唐小天漫游西工大</h1>
+<h2 align="center">唐小天漫游西工大</h2>
 
-<p align="center">西北工业大学长安校区 · 非官方 3D 漫游</p>
+<p align="center">西北工业大学长安校区 · 非官方游戏</p>
 
 <p align="center">
   <a href="https://github.com/hachimitsu-cat/tang-xiaotian-nwpu/releases/download/v2.2.0/TangXiaotian-2.2.0-Windows-Android.zip"><img src="docs/campus/download.svg" width="420" alt="点击下载游戏 · Windows 电脑和安卓手机共用一个 ZIP · 278 MB"></a>
 </p>
 
 <p align="center">
-  <strong>解压后</strong>，电脑运行 <code>.exe</code>，安卓安装 <code>.apk</code><br>
-  <sub>v2.2.0 · Windows 64 位 · Android 7.0+（ARM64）</sub>
+  <strong>先解压</strong>，电脑选 EXE，安卓选 APK<br>
+  <sub>v2.2.0 · Windows 64 位 · 安卓 7.0+（ARM64）</sub>
 </p>
 
 ![唐小天展开飞翼，飞过启真湖和图书馆](docs/campus/lake-flight.webp)
 
-## 校园实机画面
+### 校园实机画面
 
-从东大门出发，去停机坪找运‑20，傍晚沿林荫道走到启真湖看夜景。全校区开放探索，你可以拍照、跳舞，打卡 **59 处地标**，收集 **73 枚纪念章**，也可以挑战 **3 条计时赛道**。
+从东大门出发，去停机坪找运‑20，傍晚沿林荫道走到启真湖看夜景。在这座 3D 校园里，你可以自由飞行、拍照、跳舞，打卡 **59 处地标**，收集 **73 枚纪念章**，也可以挑战 **3 条计时赛道**。
 
 <p align="center">
   <img src="docs/campus/east-gate.webp" width="380" alt="唐小天跑过西北工业大学东大门">
@@ -24,9 +24,9 @@
   <img src="docs/campus/qizhen-night.webp" width="380" alt="夜色里，图书馆的灯光倒映在启真湖中">
 </p>
 
-<p align="center"><sub>Windows 版高清画质实机取景，拍摄时隐藏了操作界面。手机端画质因设备和设置而异。</sub></p>
+<p align="center"><sub>Windows 版实机取景 · 高清画质 · 已隐藏操作界面</sub></p>
 
-## 下载后怎么安装
+### 下载后怎么安装
 
 电脑和安卓手机共用[同一个安装包（ZIP，278 MB）](https://github.com/hachimitsu-cat/tang-xiaotian-nwpu/releases/download/v2.2.0/TangXiaotian-2.2.0-Windows-Android.zip)。下载后解压，只需打开与你的设备对应的文件。
 
@@ -37,7 +37,7 @@
 
 如果从 [Releases 发布页](https://github.com/hachimitsu-cat/tang-xiaotian-nwpu/releases/tag/v2.2.0) 进入，选文件名以 `Windows-Android.zip` 结尾的安装包。`Source code` 是给开发者的源码。
 
-## 开始漫游
+### 开始漫游
 
 | 操作 | 电脑 | 手机横屏 |
 | --- | --- | --- |
@@ -51,7 +51,7 @@
 
 [安装、操作与存档说明](原生版使用说明.md) · [本版测试记录](原生版测试/2.2.0/测试记录.md) · [校区建模检查报告（PDF）](https://github.com/hachimitsu-cat/tang-xiaotian-nwpu/releases/download/v2.2.0/Campus-3D-Review-2.2.0.pdf)
 
-## 项目资料
+### 项目资料
 
 <details>
 <summary><strong>角色、地标与校区还原范围</strong></summary>
