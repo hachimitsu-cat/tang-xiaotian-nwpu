@@ -1,0 +1,18 @@
+Chang'an campus landscape and street data / 长安校区游戏场景数据
+Map data © OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Derived road data is provided under the ODbL in the distribution under 地图数据
+and in the source tree under src/circulation.js and src/street-axis.js.
+The campus reconstruction is an unofficial interpretation. It is not a navigation service.
+
+Terrain Tiles was accessed on 2026-12-29 from https://registry.opendata.aws/terrain-tiles/
+United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data
+courtesy of the U.S. Geological Survey.
+Contains modified Copernicus Sentinel data 2025.
+Sentinel-2 L2A, scene S2A_49SBT_20251120_0_L2A, via Earth Search / Element 84.
+https://registry.opendata.aws/sentinel-2-l2a-cogs/
+
+Photographs were consulted for modelling. No third-party reference photographs or
+commercial orthophoto tiles are embedded in the game. The mascot is adapted from
+the supplied material. No endorsement by the university is claimed.

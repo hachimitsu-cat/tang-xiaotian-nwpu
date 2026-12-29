@@ -1,0 +1,47 @@
+[
+  {
+    "area": "G",
+    "display": [
+      1920,
+      1080
+    ],
+    "end_distance": 0.2,
+    "fps": 120.0,
+    "frames": 635,
+    "max_ms": 8.51,
+    "min_scale": 1.0,
+    "p95": 8.35,
+    "p99": 8.39,
+    "seconds": 5.291
+  },
+  {
+    "area": "stair",
+    "display": [
+      1920,
+      1080
+    ],
+    "end_distance": 0.22,
+    "fps": 120.0,
+    "frames": 522,
+    "max_ms": 8.76,
+    "min_scale": 1.0,
+    "p95": 8.36,
+    "p99": 8.55,
+    "seconds": 4.35
+  },
+  {
+    "area": "Lab2",
+    "display": [
+      1920,
+      1080
+    ],
+    "end_distance": 0.23,
+    "fps": 119.7,
+    "frames": 716,
+    "max_ms": 29.54,
+    "min_scale": 1.0,
+    "p95": 8.36,
+    "p99": 8.45,
+    "seconds": 5.979
+  }
+]

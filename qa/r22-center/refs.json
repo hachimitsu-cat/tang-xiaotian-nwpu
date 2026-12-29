@@ -1,0 +1,100 @@
+[
+  {
+    "id": 137,
+    "photo": "qa/real-center/photos/roofS.jpg",
+    "url": "https://jijian.nwpu.edu.cn/info/1059/6853.htm",
+    "view": 286,
+    "note": "校方主体封顶照片，自西向东。图左北翼的屋面退台、两端折回和院心井口可辨，外侧窗型不可读。"
+  },
+  {
+    "id": 137,
+    "photo": "qa/r22-center/photos/r22Lab2.jpg",
+    "url": "https://6bcj.cscec.com/xwzx/gsyw/202509/3902402.html",
+    "view": 208,
+    "note": "中建六局发布的施工航拍，画面下沿对应北侧街路。只用来判断北翼与路网的相对关系，视角不一致。"
+  },
+  {
+    "id": 138,
+    "photo": "qa/r22-center/photos/r22Lab0.jpg",
+    "url": "https://6bcj.cscec.com/xwzx/gsyw/202512/3924262.html",
+    "view": 304,
+    "note": "中建六局东南施工斜拍。南翼东段可读八个结构开间及不同层的宽、窄窗组合。施工照片不代表完工色彩。"
+  },
+  {
+    "id": 138,
+    "photo": "qa/r22-center/photos/r22Lab1.jpg",
+    "url": "https://jijian.nwpu.edu.cn/info/1052/7843.htm",
+    "view": 209,
+    "note": "校方后期方案透视可见南侧凹入口和上方栅格，不能据此确认使用中的门扇、灯具和铺地。"
+  },
+  {
+    "id": 139,
+    "photo": "qa/real-center/photos/roofS.jpg",
+    "url": "https://jijian.nwpu.edu.cn/info/1059/6853.htm",
+    "view": 286,
+    "note": "西向端翼间确有朝向华山路的开口，照片从西向东。保留原四层端翼与通行空间。"
+  },
+  {
+    "id": 139,
+    "photo": "qa/r22-center/photos/r22Lab2.jpg",
+    "url": "https://6bcj.cscec.com/xwzx/gsyw/202509/3902402.html",
+    "view": 142,
+    "note": "施工方场地俯视图，上南下北。右缘分隔绿带主路及施工边界只作西侧通道位置参考。"
+  },
+  {
+    "id": 140,
+    "photo": "qa/r22-center/photos/r22Lab0.jpg",
+    "url": "https://6bcj.cscec.com/xwzx/gsyw/202512/3924262.html",
+    "view": 304,
+    "note": "东端两翼及南端窗洞已有结构实物。施工时两端之间未见横穿内院的多层桥体，圆孔门架没有在此张照片中完成。"
+  },
+  {
+    "id": 140,
+    "photo": "qa/r22-center/photos/r22Lab1.jpg",
+    "url": "https://jijian.nwpu.edu.cn/info/1052/7843.htm",
+    "view": 211,
+    "note": "西工大基建处项目页的方案效果图。校准带圆形开口的东入口、横向幕墙和沿斜路展开的前场。"
+  },
+  {
+    "id": 140,
+    "photo": "qa/r22-center/photos/r22Lab1.jpg",
+    "url": "https://jijian.nwpu.edu.cn/info/1052/7843.htm",
+    "view": 305,
+    "note": "门庭仰视为模型检验机位，原图为斜俯方案图。圆孔内衬、百叶截面和灯槽均为推定构造。"
+  },
+  {
+    "id": 140,
+    "photo": "qa/r22-center/photos/r22Lab3.jpg",
+    "url": "https://6bcj.cscec.com/xwzx/gsyw/202502/3855569.html",
+    "view": 106,
+    "note": "施工方开工时的早期透视图，仅参考端部竖条、深色玻璃和首层分缝。后期方案改有入口门架，以后者为准。"
+  },
+  {
+    "id": 140,
+    "photo": "qa/r22-center/photos/r22Lab2.jpg",
+    "url": "https://6bcj.cscec.com/xwzx/gsyw/202509/3902402.html",
+    "view": 304,
+    "note": "工地航拍可辨东侧支路与西侧主路方向，仅用于约束广场边界。"
+  },
+  {
+    "id": 141,
+    "photo": "qa/real-center/photos/roofS.jpg",
+    "url": "https://jijian.nwpu.edu.cn/info/1059/6853.htm",
+    "view": 286,
+    "note": "校方西侧封顶航拍明确显示横向双天井和四个小井座。井上覆盖物及装饰在施工时未完成。"
+  },
+  {
+    "id": 141,
+    "photo": "qa/r22-center/photos/r22Lab1.jpg",
+    "url": "https://jijian.nwpu.edu.cn/info/1052/7843.htm",
+    "view": 212,
+    "note": "后期效果图可见屋顶植被、浅色周边和两条长采光槽。模型叠加了封顶时已有的双井。"
+  },
+  {
+    "id": 141,
+    "photo": "qa/r22-center/photos/r22Lab1.jpg",
+    "url": "https://jijian.nwpu.edu.cn/info/1052/7843.htm",
+    "view": 266,
+    "note": "低楼面向东侧院落，公开方案仅显示立面明暗和竖向构件，近景门扇、雨棚拉杆与地面为推定。"
+  }
+]

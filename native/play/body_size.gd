@@ -1,0 +1,15 @@
+# Generated from src/avatar-size.js by native-export/size.mjs.
+extends RefCounted
+
+const AIM_HEIGHT := 1.384558824
+const BODY_HEIGHT := 2.573529412
+const BODY_RADIUS := 0.465000000
+const CAMERA_EYE := 2.382352941
+const ENTRY_DISTANCE := 8.740000000
+const FOLLOW_DISTANCE := 13.420000000
+const HEADROOM := 2.625529412
+const MESH_HEIGHT := 4.350060000
+const METERS_PER_UNIT := 0.680000000
+const MODEL_SCALE := 0.591607797
+const SOLE_OFFSET := 0.005034582
+const STANDING_METERS := 1.750000000

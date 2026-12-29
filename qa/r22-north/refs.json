@@ -1,0 +1,44 @@
+[
+ {
+  "id": 20,
+  "photo": "qa/living/dorm-b.png",
+  "url": "https://en.nwpu.edu.cn/__local/A/74/17/4CF2B7A1CA6EF7FDBE4861FCC0E_EF060747_4CE60.png",
+  "view": 298,
+  "note": "东侧航拍远处，树冠上 B 座浅色门头局部。实机采用近距离观察，地面细部按 C、D 参照。"
+ },
+ {
+  "id": 23,
+  "photo": "qa/northern/campusEast.jpg",
+  "url": "https://en.nwpu.edu.cn/info/1175/6583.htm",
+  "view": 313,
+  "note": "校方西北航拍中 A 座两翼之间可见浅框和深色开口。实机西门近景，非同角拍摄。"
+ },
+ {
+  "id": 27,
+  "photo": "qa/northern/campusEast.jpg",
+  "url": "https://en.nwpu.edu.cn/info/1175/6583.htm",
+  "view": 314,
+  "note": "航拍左侧最远一列的北端灰墙和浅窗带。机位移近观察，未认证每扇窗。"
+ },
+ {
+  "id": 34,
+  "photo": "qa/real-center/photos/h5.jpg",
+  "url": "https://www.vrqjcs.com/p/eba94f55e47640bf",
+  "view": 228,
+  "note": "图右下近端为 C 座南翼，后方是 A 座。十四处投影对位。"
+ },
+ {
+  "id": 34,
+  "photo": "qa/real-center/photos/h5.jpg",
+  "url": "https://www.vrqjcs.com/p/eba94f55e47640bf",
+  "view": 299,
+  "note": "东端特写对照照片右下的窄梯窗、四开间矮段阳台及双列小窗。"
+ },
+ {
+  "id": 59,
+  "photo": "qa/real-north/evidence/safeA-7.jpg",
+  "url": "https://guozi.nwpu.edu.cn/info/1015/6153.htm",
+  "view": 300,
+  "note": "只取组图左上工地器材作参照，照片没有标明哪一排，摆位及设备类型仍为推定。"
+ }
+]

@@ -1,0 +1,10 @@
+import bitumenN from '../assets/clean_asphalt_nor_gl.jpg'
+import bitumenARM from '../assets/clean_asphalt_arm.jpg'
+import castN from '../assets/concrete_wall_007_nor_gl.jpg'
+import castARM from '../assets/concrete_wall_007_arm.jpg'
+import slabN from '../assets/granite_tile_nor_gl.jpg'
+import slabARM from '../assets/granite_tile_arm.jpg'
+import paversN from '../assets/concrete_pavement_nor_gl.jpg'
+import plasterN from '../assets/plastered_wall_02_nor_gl.jpg'
+import brickN from '../assets/red_brick_nor_gl.jpg'
+export default {bitumenN,bitumenARM,castN,castARM,slabN,slabARM,paversN,plasterN,brickN}

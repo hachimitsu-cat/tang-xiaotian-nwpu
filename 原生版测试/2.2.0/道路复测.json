@@ -1,0 +1,14 @@
+{
+  "count": {
+    "bodyRadius": 0.465,
+    "headroom": 2.6255294117647057,
+    "lines": 140,
+    "legs": 662,
+    "sweeps": 680,
+    "trees": 6787,
+    "fixtures": 1975,
+    "walls": 3542,
+    "stops": 59
+  },
+  "results": []
+}

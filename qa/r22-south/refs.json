@@ -1,0 +1,23 @@
+[
+ {
+  "id": 159,
+  "photo": "qa/r22-south/exp2_1.jpg",
+  "url": "https://jijian.nwpu.edu.cn/info/1059/6853.htm",
+  "view": 312,
+  "note": "2 号实验楼封顶照片向西看，照片左侧隔路邻楼为航宇北组团。只匹配抬高中部门厅、纵列框架和屋面，非竣工实拍。"
+ },
+ {
+  "id": 160,
+  "photo": "qa/r22-south/block159-photo.jpg",
+  "url": "https://jijian.nwpu.edu.cn/info/1059/6853.htm",
+  "view": 312,
+  "note": "同一校方航拍左缘局部。西北斜切转角在右上方，西翼只有局部屋面可判读，不可据此验证西向完整立面。"
+ },
+ {
+  "id": 163,
+  "photo": "qa/r22-south/r22airp0_1.jpg",
+  "url": "https://jijian.nwpu.edu.cn/info/1059/6723.htm",
+  "view": 112,
+  "note": "校方一号楼封顶航拍。只对照右下角紧邻折翼的低矮平屋面及女儿墙，不能据此确认北组团竣工外墙。"
+ }
+]

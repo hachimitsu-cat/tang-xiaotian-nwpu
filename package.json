@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "playwright-core": "^1.56.1",
+    "three": "^0.171.0"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "model": "node export.mjs",
+    "test": "node qa/check-world.mjs && node qa/directions.mjs && node qa/test.mjs full && node qa/camera-check.mjs && node qa/tour.mjs"
+  },
+  "devDependencies": {
+    "clipper-lib": "^6.4.2"
+  }
+}

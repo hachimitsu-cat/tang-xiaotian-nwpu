@@ -1,0 +1,16 @@
+﻿唐小天漫游西工大 2.2.0（versionCode 5）
+ARM64 · minSdk 24 · targetSdk 35
+SHA-256  552b2a5b3ab0907e12aac4c040175e8be4dc5f1ee3a3552fe5c85f4cec91b981
+应用标识 com.tangcampus.changan 与原正式版本一致。已比对 2.1.0 的签名证书摘要，相同。16 KiB 页对齐验证通过。
+校验 APK 中的 696 个项目。地图、楼名范围与 314 个取景机位数据同工程逐字节一致。
+
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+
+MuMu Android 12 独立测试实例
+2.1.0（4）覆盖至 2.2.0（5），保留 4 个已到地标、3 枚纪念章。楼名修订后再覆盖同版本。
+横屏触控打开取景，输入 306，选择开始漫游。用虚拟摇杆向前走，直达 G 座门口，坡脚与门前的 HUD 均显示星天苑 G 座。
+测试截图存于工作区同目录的“安卓复测”文件夹。未测实体手机的持续帧率、温度和耗电。

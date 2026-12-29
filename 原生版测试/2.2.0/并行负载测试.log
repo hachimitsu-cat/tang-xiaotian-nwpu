@@ -1,0 +1,28 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+Vulkan 1.4.351 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+Campus mesh resources: 924, blocks: 3311, bytes: 33700326
+NATIVE_READY 2169ms  NVIDIA GeForce RTX 5060 Laptop GPU / forward_plus
+SAMPLE 0 fps=120.1 p95=8.36ms  draws=1399.0 tris=4254171.0  scale=1.0 size=(1920, 1080)
+SAMPLE 2 fps=120.1 p95=8.36ms  draws=1069.0 tris=3823961.0  scale=1.0 size=(1920, 1080)
+SAMPLE 3 fps=113.8 p95=13.73ms  draws=1214.0 tris=3582417.0  scale=1.0 size=(1920, 1080)
+SAMPLE 12 fps=108.0 p95=16.82ms  draws=1129.0 tris=3949397.0  scale=1.0 size=(1920, 1080)
+SAMPLE 15 fps=104.6 p95=25.02ms  draws=687.0 tris=2159622.0  scale=1.0 size=(1920, 1080)
+SAMPLE 58 fps=100.4 p95=25.04ms  draws=674.0 tris=1785375.0  scale=1.0 size=(1920, 1080)
+NATIVE_OK
+
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+Vulkan 1.4.351 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+Campus mesh resources: 924, blocks: 3311, bytes: 33700326
+NATIVE_READY 2033ms  NVIDIA GeForce RTX 5060 Laptop GPU / forward_plus
+SAMPLE 229 fps=118.2 p95=8.48ms  draws=656.0 tris=3205716.0  scale=1.0 size=(1920, 1080)
+SAMPLE 298 fps=114.1 p95=12.58ms  draws=497.0 tris=2762309.0  scale=1.0 size=(1920, 1080)
+SAMPLE 299 fps=117.9 p95=11.61ms  draws=702.0 tris=2699261.0  scale=1.0 size=(1920, 1080)
+SAMPLE 301 fps=117.1 p95=8.48ms  draws=549.0 tris=2176838.0  scale=1.0 size=(1920, 1080)
+SAMPLE 304 fps=120.0 p95=8.37ms  draws=359.0 tris=1510961.0  scale=1.0 size=(1920, 1080)
+SAMPLE 305 fps=119.9 p95=8.37ms  draws=220.0 tris=1623672.0  scale=1.0 size=(1920, 1080)
+SAMPLE 306 fps=118.2 p95=9.03ms  draws=476.0 tris=2581236.0  scale=1.0 size=(1920, 1080)
+SAMPLE 309 fps=119.0 p95=8.83ms  draws=1013.0 tris=3889456.0  scale=1.0 size=(1920, 1080)
+SAMPLE 312 fps=120.0 p95=8.35ms  draws=443.0 tris=2261548.0  scale=1.0 size=(1920, 1080)
+NATIVE_OK
